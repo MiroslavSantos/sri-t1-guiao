@@ -153,6 +153,24 @@ body:has(#f-Kiara:checked) .cartao:not([data-p~="Kiara"]):not([data-p~="Todos"])
 body:has(#f-Kiara:checked) .seg:not([data-p~="Kiara"]){opacity:.28}
 body:has(#f-Kiara:checked) .legenda label:not([for="f-Kiara"]){opacity:.45}
 
+
+/* computador: página larga, cartões em duas colunas (no telemóvel fica tudo igual) */
+@media (min-width:1000px){
+  .pagina{max-width:1240px;padding:0 32px}
+  .topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:48px;align-items:end;padding-top:36px}
+  .topo>.rotulo,.topo>h1,.topo>.sub{grid-column:1}
+  .topo>.meta{grid-column:2;grid-row:1 / span 3;margin-top:0}
+  h1{font-size:60px}
+  .aviso{font-size:17px}
+  .faixa{height:44px}
+  .lbl{font-size:13px}
+  .filtros{margin-left:-32px;margin-right:-32px;padding-left:32px;padding-right:32px}
+  .botoes label{flex:0 1 auto;padding:0 18px;min-width:120px}
+  .cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .cartao.mini{grid-column:1 / -1}
+  .perguntas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;align-items:start}
+  .perguntas>h2,.perguntas>.p-sub{grid-column:1 / -1}
+}
 </style>
 </head>
 <body data-f="Todos">
